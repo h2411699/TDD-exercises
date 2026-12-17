@@ -16,5 +16,15 @@ int main(void) {
     calculate(-9, "+", 4, result);
     assert(strcmp(result, "-5") == 0);
 
+    /* テスト2 */
+    calculate(81, "-", 54, result);
+    assert(strcmp(result, "27") == 0);
+
+    calculate(-7, "-", 8, result);
+    assert(strcmp(result, "-15") == 0);
+
+    calculate(-51, "-", -12, result);
+    assert(strcmp(result, "-39") == 0);
+
     return 0;
 }
