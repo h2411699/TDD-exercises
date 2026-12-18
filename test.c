@@ -26,5 +26,14 @@ int main(void) {
     calculate(-51, "-", -12, result);
     assert(strcmp(result, "-39") == 0);
 
+    /* テスト3 */
+    calculate(10, "*", 20, result);
+    assert(strcmp(result, "200") == 0);
+
+    calculate(-7, "*", 15, result);
+    assert(strcmp(result, "-105") == 0);
+
+    calculate(-41, "*", 0, result);
+    assert(strcmp(result, "0") == 0);
     return 0;
 }
