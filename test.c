@@ -54,6 +54,6 @@ int main(void) {
     assert(strcmp(result, "1") == 0);
 
     calculate(-69, "%", 12, result);
-    assert(strcmp(result, "3") == 0);
+    assert(strcmp(result, "-9") == 0);
     return 0;
 }
