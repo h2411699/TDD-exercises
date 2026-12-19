@@ -35,5 +35,16 @@ int main(void) {
 
     calculate(-41, "*", 0, result);
     assert(strcmp(result, "0") == 0);
+
+    /* テスト4 */
+    calculate(10, "/", 3, result);
+    assert(strcmp(result, "3") == 0);
+
+    calculate(32, "/", -6, result);
+    assert(strcmp(result, "-5") == 0);
+
+    calculate(-40, "/", -7, result);
+    assert(strcmp(result, "5") == 0);
+
     return 0;
 }
