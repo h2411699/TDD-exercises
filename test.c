@@ -75,5 +75,7 @@ int main(void) {
     calculate(-7, "%", 0, result);
     assert(strcmp(result, "error : division by zero") == 0);
 
+    printf("All tests passed\n");
+
     return 0;
 }
