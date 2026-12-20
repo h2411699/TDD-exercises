@@ -55,5 +55,25 @@ int main(void) {
 
     calculate(-69, "%", 12, result);
     assert(strcmp(result, "-9") == 0);
+
+    /* テスト6 */
+    calculate(28, "/", 0, result);
+    assert(strcmp(result, "error : division by zero") == 0);
+
+    calculate(0, "/", 0, result);
+    assert(strcmp(result, "error : division by zero") == 0);
+
+    calculate(-12, "/", 0, result);
+    assert(strcmp(result, "error : division by zero") == 0);
+
+    calculate(14, "%", 0, result);
+    assert(strcmp(result, "error : division by zero") == 0);
+
+    calculate(0, "%", 0, result);
+    assert(strcmp(result, "error : division by zero") == 0);
+
+    calculate(-7, "%", 0, result);
+    assert(strcmp(result, "error : division by zero") == 0);
+
     return 0;
 }
