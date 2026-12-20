@@ -75,7 +75,17 @@ int main(void) {
     calculate(-7, "%", 0, result);
     assert(strcmp(result, "error : division by zero") == 0);
 
-    printf("All tests passed\n");
+    /* テスト7 */
+    calculate(25, "?", 31, result);
+    assert(strcmp(result, "error : invalid operator") == 0);
 
+    calculate(55, "<", 19, result);
+    assert(strcmp(result, "error : invalid operator") == 0);
+
+    calculate(99, "=", 10, result);
+    assert(strcmp(result, "error : invalid operator") == 0);
+
+    printf("All tests passed\n");
+    
     return 0;
 }
